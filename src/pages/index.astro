@@ -1,6 +1,6 @@
 ---
 const title = 'Rich Dullaghan';
-const description = 'Product, AI, and the future of work.';
+const description = 'Product manager based in Berlin. Two decades in tech, ten years at GoFundMe, now in growth at a German immigration startup.';
 ---
 
 <!doctype html>
@@ -28,45 +28,91 @@ const description = 'Product, AI, and the future of work.';
   <body>
     <main>
       <h1>Rich Dullaghan</h1>
-      <p>Product, AI, and the future of work.</p>
-      <ul>
-        <li><a href="https://2fish.io">2fish.io</a> &mdash; consulting + implementation, with Scott.</li>
-        <li><a href="https://www.linkedin.com/in/richdullaghan">LinkedIn</a></li>
-      </ul>
+
+      <section>
+        <p>
+          Hi, I&rsquo;m Rich. I&rsquo;ve worked in tech for a couple of decades, spent ten of those years at GoFundMe scaling the platform internationally,
+          and most recently joined as the first growth PM at a German startup that helps students and workers immigrate.
+          Originally from San Diego, now based in Berlin.
+        </p>
+
+        <p>
+          Lately I&rsquo;ve been thinking a lot about how our society adapts to the rapid advances in AI, with a particular interest in the impact on the economy and labor,
+          and how we can accelerate social impact with the tools businesses are using to accelerate all sorts of things.
+        </p>
+
+        <p>
+          Outside of all that, I&rsquo;m into electronic music (too many pairs of headphones, a handful of synthesizers), countryside bike rides, and a well-baked sourdough.
+        </p>
+      </section>
+
+      <nav aria-label="Elsewhere">
+        <a href="https://www.linkedin.com/in/richdullaghan">LinkedIn</a>
+        <a href="https://soundcloud.com/richdub">SoundCloud</a>
+      </nav>
     </main>
+
     <style is:global>
       :root {
         color-scheme: light dark;
-        --fg: #111;
-        --muted: #555;
-        --bg: #fafafa;
-        --accent: #0a58ca;
+        --bg: #fbfaf6;
+        --fg: #1a1a1a;
+        --muted: #6b6660;
+        --accent: #b8542b;
+        --rule: #e6e1d8;
       }
       @media (prefers-color-scheme: dark) {
         :root {
-          --fg: #eee;
-          --muted: #999;
-          --bg: #111;
-          --accent: #6ea8fe;
+          --bg: #14120e;
+          --fg: #ece8e0;
+          --muted: #8d877d;
+          --accent: #e58c5d;
+          --rule: #2a2620;
         }
       }
+      * { box-sizing: border-box; }
       html, body { margin: 0; padding: 0; background: var(--bg); color: var(--fg); }
       body {
-        font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-        font-size: 18px;
-        line-height: 1.6;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        font-size: 17px;
+        line-height: 1.65;
         min-height: 100vh;
-        display: grid;
-        place-items: center;
-        padding: 2rem 1.5rem;
+        padding: 4rem 1.5rem 3rem;
+        display: flex;
+        justify-content: center;
       }
       main { max-width: 36rem; width: 100%; }
-      h1 { font-size: 1.5rem; font-weight: 600; margin: 0 0 0.25rem; letter-spacing: -0.01em; }
-      p { margin: 0 0 1.5rem; color: var(--muted); }
-      ul { list-style: none; padding: 0; margin: 0; }
-      li { margin: 0.5rem 0; color: var(--muted); }
-      a { color: var(--accent); text-decoration: none; border-bottom: 1px solid currentColor; }
-      a:hover { opacity: 0.7; }
+      h1 {
+        font-family: "Iowan Old Style", "Charter", Georgia, "Times New Roman", serif;
+        font-weight: 600;
+        font-size: clamp(2.1rem, 6vw, 2.75rem);
+        letter-spacing: -0.015em;
+        line-height: 1.1;
+        margin: 0 0 2rem;
+      }
+      section p {
+        margin: 0 0 1.25rem;
+      }
+      section p:last-child { margin-bottom: 0; }
+      a {
+        color: var(--accent);
+        text-decoration: none;
+        border-bottom: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+        transition: border-color 0.15s;
+      }
+      a:hover { border-bottom-color: var(--accent); }
+      nav {
+        margin-top: 2.25rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--rule);
+        display: flex;
+        gap: 1.75rem;
+        flex-wrap: wrap;
+        font-size: 0.95rem;
+      }
+      @media (min-width: 768px) {
+        body { padding: 7rem 2rem 4rem; }
+      }
     </style>
   </body>
 </html>
